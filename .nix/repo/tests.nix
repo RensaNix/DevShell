@@ -1,10 +1,5 @@
-{
-  inputs,
-  cell,
-}: let
-  pkgs = inputs.nixpkgs;
-  ntlib = inputs.nixtest-lib.lib {inherit pkgs;};
-  devshell = import "${inputs.self}/lib" {inherit pkgs;};
+{inputs, ...}: let
+  inherit (inputs) pkgs ntlib devshell;
 in {
   tests = ntlib.mkNixtest {
     modules = ntlib.autodiscover {dir = "${inputs.self}/tests";};

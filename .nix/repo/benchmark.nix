@@ -1,10 +1,9 @@
-{
-  inputs,
-  cell,
-}: {
-  bench = inputs.nixpkgs.writeShellApplication {
+{inputs, ...}: let
+  inherit (inputs) pkgs;
+in {
+  bench = pkgs.writeShellApplication {
     name = "benchmark";
-    runtimeInputs = [inputs.nixpkgs.hyperfine];
+    runtimeInputs = [pkgs.hyperfine];
     text = ''
       echo "Comparison cases first:"
       hyperfine -w 3 \

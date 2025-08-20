@@ -1,13 +1,10 @@
-{
-  inputs,
-  cell,
-}: let
-  devshell = import "${inputs.self}/lib" {
-    pkgs = inputs.nixpkgs;
-  };
+{inputs, ...}: let
+  inherit (inputs) pkgs devshell;
 in {
   default = devshell.mkShell {
-    packages = [inputs.nixpkgs.alejandra];
+    packages = [
+      pkgs.alejandra
+    ];
     env."HELLO".value = "world!";
     enterShellCommands.test = {
       text = "echo Hello $HELLO";
