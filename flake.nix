@@ -32,9 +32,14 @@
         (simple "devShells")
         (simple "tests")
         (simple "benchmark")
+        (simple "docs")
       ];
     }
     {
-      packages = ren.select self [["repo" "tests"] ["repo" "benchmark"]];
+      packages = ren.select self [
+        ["repo" "tests"]
+        ["repo" "benchmark"]
+        ["repo" "docs"]
+      ];
     };
 }

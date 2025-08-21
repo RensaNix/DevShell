@@ -3,7 +3,7 @@
   lib ? pkgs.lib,
   ...
 }: rec {
-  modules = import ./modules;
+  modules = ./modules;
   eval = {config, ...}: let
     res = lib.evalModules {
       modules = [config modules];

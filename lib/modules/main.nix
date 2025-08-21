@@ -80,18 +80,36 @@ in {
     name = mkOption {
       type = types.str;
       default = "devshell";
+      description = ''
+        Name of the shell.
+      '';
     };
     packages = mkOption {
       type = types.listOf types.package;
       default = [];
+      description = ''
+        Packages to install into the devshell.
+      '';
     };
     enterShellCommands = mkOption {
       type = types.attrsOf entryType;
       default = {};
+      description = ''
+        Commands to run when entering the shell.
+      '';
+      example = {
+        "hello".text = "echo Hello world";
+      };
     };
     interactiveShellCommands = mkOption {
       type = types.attrsOf entryType;
       default = {};
+      description = ''
+        Commands to run when entering an interactive shell.
+      '';
+      example = {
+        "hello".text = "echo Hello world";
+      };
     };
   };
 
