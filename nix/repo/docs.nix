@@ -41,9 +41,9 @@ in
         repo_name = "rensa-nix/devshell";
         repo_url = "https://gitlab.com/rensa-nix/devshell";
         theme = {
-          logo = "images/logo.png";
+          logo = "images/logo.svg";
           icon.repo = "simple/gitlab";
-          favicon = "images/favicon.png";
+          favicon = "images/logo.svg";
         };
         nav = [
           {"Introduction" = "index.md";}
