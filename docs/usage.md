@@ -5,7 +5,13 @@
 The absolute minimum to get started:
 
 ```nix
-devshell.mkShell {}
+let
+  # make sure to add 
+  #  inputs.devshell.url = "gitlab:rensa-nix/devshell?dir=lib";
+  # to your inputs
+  devshell = inputs.devshell.lib { inherit pkgs; };
+in
+  devshell.mkShell {}
 ```
 
 That's it. You've got yourself a shell. Not very exciting, but it works.
