@@ -1,28 +1,13 @@
 {
   "nodes": {
-    "mkdocs-material-umami": {
-      "locked": {
-        "lastModified": 1745840856,
-        "narHash": "sha256-1Ad1JTMQMP6YsoIKAA+SBCE15qWrYkGue9/lXOLnu9I=",
-        "owner": "technofab",
-        "repo": "mkdocs-material-umami",
-        "rev": "3ac9b194450f6b779c37b8d16fec640198e5cd0a",
-        "type": "gitlab"
-      },
-      "original": {
-        "owner": "technofab",
-        "repo": "mkdocs-material-umami",
-        "type": "gitlab"
-      }
-    },
     "nixmkdocs": {
       "locked": {
         "dir": "lib",
-        "lastModified": 1755783537,
-        "narHash": "sha256-78lWSC3UzkpWYsnyncqbrE37gEIWLzejOeDyoBb6h5o=",
+        "lastModified": 1755785622,
+        "narHash": "sha256-xBb9PCkszmrWSEqUiPC7oBJABm1thF572S5QHtloZ+M=",
         "owner": "TECHNOFAB",
         "repo": "nixmkdocs",
-        "rev": "4fd5a351c54e005c4e8df7e23a8e4eec9d3b8cd1",
+        "rev": "61da605a9bff12f66c4b743f43aea59ca200f533",
         "type": "gitlab"
       },
       "original": {
@@ -51,9 +36,25 @@
     },
     "root": {
       "inputs": {
-        "mkdocs-material-umami": "mkdocs-material-umami",
         "nixmkdocs": "nixmkdocs",
-        "nixtest-lib": "nixtest-lib"
+        "nixtest-lib": "nixtest-lib",
+        "treefmt-nix": "treefmt-nix"
+      }
+    },
+    "treefmt-nix": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1756662192,
+        "narHash": "sha256-F1oFfV51AE259I85av+MAia221XwMHCOtZCMcZLK2Jk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "1aabc6c05ccbcbf4a635fb7a90400e44282f61c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
       }
     }
   },
