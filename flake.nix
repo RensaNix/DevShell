@@ -2,16 +2,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     ren.url = "gitlab:rensa-nix/core?dir=lib";
-    std = {
-      url = "github:divnix/std";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        lib.follows = "nixpkgs";
-        paisano-tui.follows = "";
-        dmerge.follows = "";
-        blank.follows = "";
-      };
-    };
   };
 
   outputs = {
@@ -22,7 +12,7 @@
     ren.buildWith
     {
       inherit inputs;
-      cellsFrom = ./.nix;
+      cellsFrom = ./nix;
       transformInputs = system: i:
         i
         // {
