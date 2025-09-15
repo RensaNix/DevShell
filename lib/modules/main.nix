@@ -124,8 +124,12 @@ in {
       meta.mainProgram = "devshell-${config.name}";
     };
     finalPackage = mkNakedShell {
-      name = config.name;
+      inherit (config) name;
       profile = config.shell.finalProfile;
+      passthru = {
+        metadata = config.meta.finalMetadata;
+        metadataJson = config.meta.finalJson;
+      };
     };
   };
 }

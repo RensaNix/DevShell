@@ -30,7 +30,7 @@ in
     (derivation {
       inherit name;
 
-      system = stdenv.hostPlatform.system;
+      inherit (stdenv.hostPlatform) system;
 
       # `nix develop` actually checks and uses builder. And it must be bash.
       builder = bashPath;

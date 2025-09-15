@@ -13,10 +13,15 @@ in {
         };
       })
     ];
-    env."HELLO".value = "world!";
-    enterShellCommands.test = {
-      text = "echo Hello $HELLO";
-      deps = ["env"];
+    meta = {
+      enableMenu = true;
+      showMenu = "always";
+      entries = {
+        "World" = {
+          section = "Hello";
+          description = "meow";
+        };
+      };
     };
   };
 }

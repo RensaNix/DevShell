@@ -13,7 +13,7 @@
     prefix,
     ...
   } @ args: let
-    vals = filter (key: args.${key} != null && args.${key} != false) [
+    vals = filter (key: args.${key} != null && args.${key}) [
       "eval"
       "prefix"
       "unset"
@@ -122,5 +122,14 @@ in {
     };
     enterShellCommands."env".text = concatStringsSep "\n" (map envToBash (builtins.attrValues config.env));
     # TODO: collect all env vars, then add them to the menu if they have a description and "visibile == true"
+
+    meta = {
+      sections."Environment Variables".color = "red";
+      entries."XDG_DATA_DIRS" = {
+        description = "Hello world";
+        section = "Environment Variables";
+        subEntries."Usage" = "hello world";
+      };
+    };
   };
 }
