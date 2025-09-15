@@ -13,7 +13,7 @@
     prefix,
     ...
   } @ args: let
-    vals = filter (key: args.${key} != null && args.${key}) [
+    vals = filter (key: args.${key} != null && args.${key} != false) [
       "eval"
       "prefix"
       "unset"
