@@ -38,8 +38,10 @@ in
       };
       config = {
         site_name = "Devshell";
+        site_url = "https://devshell.rensa.projects.tf";
         repo_name = "rensa-nix/devshell";
         repo_url = "https://gitlab.com/rensa-nix/devshell";
+        extra_css = ["style.css"];
         theme = {
           logo = "images/logo.svg";
           icon.repo = "simple/gitlab";
