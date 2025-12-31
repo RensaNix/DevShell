@@ -3,7 +3,8 @@
     nixtest-lib.url = "gitlab:TECHNOFAB/nixtest?dir=lib";
     nixmkdocs.url = "gitlab:TECHNOFAB/nixmkdocs?dir=lib";
     soonix-lib.url = "gitlab:TECHNOFAB/soonix?dir=lib";
-    nix-gitlab-ci-lib.url = "gitlab:TECHNOFAB/nix-gitlab-ci/3.0.0-alpha.2?dir=lib";
+    nix-gitlab-ci-lib.url = "gitlab:TECHNOFAB/nix-gitlab-ci/3.1.2?dir=lib";
+    devtools-lib.url = "gitlab:rensa-nix/devtools/v0.1.0?dir=lib";
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
       flake = false;

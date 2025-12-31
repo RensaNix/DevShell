@@ -1,7 +1,7 @@
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    ren.url = "gitlab:rensa-nix/core?dir=lib";
+    ren.url = "gitlab:rensa-nix/core/v0.1.1?dir=lib";
   };
 
   outputs = {
@@ -24,6 +24,7 @@
         (simple "benchmark")
         (simple "docs")
         (simple "ci")
+        (simple "soonix")
       ];
     }
     {
@@ -32,6 +33,7 @@
         ["repo" "benchmark"]
         ["repo" "docs"]
         ["repo" "ci" "packages"]
+        ["repo" "soonix" "packages"]
       ];
     };
 }
